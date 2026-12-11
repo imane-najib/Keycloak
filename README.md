@@ -8,5 +8,10 @@
 #### Affichage depuis angular
 <img width="1920" height="776" alt="image" src="https://github.com/user-attachments/assets/d577d6b3-83ea-4fce-8049-6d478b5f08da" />
 
+### Securisation du backend
+#### Premier test : échec en raison de l’absence d’authentification
+<img width="948" height="720" alt="image" src="https://github.com/user-attachments/assets/f218eccd-7c51-449a-8956-51a542d11665" />
+
+
 
 
