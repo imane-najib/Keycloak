@@ -1,4 +1,4 @@
-package stage.ifm.inventoryservice.web;
+package stage.ifm.inventoryservice.security;
 
 import org.springframework.core.convert.converter.Converter;
 import org.springframework.security.authentication.AbstractAuthenticationToken;
