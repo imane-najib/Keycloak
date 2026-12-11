@@ -3,10 +3,14 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { Products } from './ui/products/products';
+import { Customers } from './ui/customers/customers';
+import {HttpClient, HttpClientModule} from '@angular/common/http';
+import {RouterLink} from '@angular/router';
 
 @NgModule({
-  declarations: [App],
-  imports: [BrowserModule, AppRoutingModule],
+  declarations: [App, Products, Customers],
+  imports: [BrowserModule, AppRoutingModule,HttpClientModule,RouterLink],
   providers: [provideBrowserGlobalErrorListeners()],
   bootstrap: [App],
 })
