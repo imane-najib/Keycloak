@@ -39,6 +39,16 @@
 <img width="1407" height="801" alt="image" src="https://github.com/user-attachments/assets/86df15f3-6e0a-45e4-9869-35711decc2fe" />
 
 
+## ORDER-SERVICE
+### Affichage des orders avec les productItem
+<img width="1185" height="723" alt="image" src="https://github.com/user-attachments/assets/40ea4641-e761-468f-a5c6-b4db73c82d43" />
+<img width="1430" height="803" alt="image" src="https://github.com/user-attachments/assets/b873e69d-ccb1-4243-94b3-477895d09048" />
+<img width="893" height="897" alt="image" src="https://github.com/user-attachments/assets/51ff431c-8848-42ac-8340-f322224f1270" />
+
+
+
+
+
 
 
 
