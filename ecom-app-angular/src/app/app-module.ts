@@ -1,20 +1,14 @@
-import {
-  APP_INITIALIZER,
-  NgModule,
-  provideBrowserGlobalErrorListeners,
-
-} from '@angular/core';
+import { APP_INITIALIZER, NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { Products } from './ui/products/products';
 import { Customers } from './ui/customers/customers';
-import { HttpClientModule} from '@angular/common/http';
-import {provideRouter, RouterLink, RouterOutlet} from '@angular/router';
-import {KeycloakAngularModule, KeycloakService, provideKeycloak} from 'keycloak-angular';
-
-
+import { HttpClientModule } from '@angular/common/http';
+import { provideRouter, RouterLink, RouterOutlet } from '@angular/router';
+import { KeycloakAngularModule, KeycloakService, provideKeycloak } from 'keycloak-angular';
+import { Orders } from './ui/orders/orders';
 
 function initializeKeycloak(keycloak: KeycloakService) {
   return () =>
@@ -22,27 +16,34 @@ function initializeKeycloak(keycloak: KeycloakService) {
       config: {
         url: 'http://localhost:8080',
         realm: 'glsid-realm-enset',
-        clientId: 'ecom-client-ang'
+        clientId: 'ecom-client-ang',
       },
       initOptions: {
         onLoad: 'check-sso',
-        silentCheckSsoRedirectUri:
-          window.location.origin + '/silent-check-sso.html',
-         checkLoginIframe: false
-      }
+        silentCheckSsoRedirectUri: window.location.origin + '/silent-check-sso.html',
+        checkLoginIframe: false,
+      },
     });
 }
 
 @NgModule({
-  declarations: [App, Products, Customers],
-  imports: [BrowserModule, KeycloakAngularModule, AppRoutingModule,HttpClientModule, RouterLink, RouterOutlet],
-  providers: [provideBrowserGlobalErrorListeners(),
+  declarations: [App, Products, Customers, Orders],
+  imports: [
+    BrowserModule,
+    KeycloakAngularModule,
+    AppRoutingModule,
+    HttpClientModule,
+    RouterLink,
+    RouterOutlet,
+  ],
+  providers: [
+    provideBrowserGlobalErrorListeners(),
     {
       provide: APP_INITIALIZER,
-      useFactory : initializeKeycloak,
-      multi : true,
-      deps : [KeycloakService]
-    }
+      useFactory: initializeKeycloak,
+      multi: true,
+      deps: [KeycloakService],
+    },
   ],
   bootstrap: [App],
 })
