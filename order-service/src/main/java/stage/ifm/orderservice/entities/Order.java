@@ -7,6 +7,7 @@ import java.time.LocalDate;
 import java.util.List;
 @Entity
 @NoArgsConstructor @Data @AllArgsConstructor @Builder @ToString
+@Table(name = "orders")
 public class Order {
     @Id
     private String id;
