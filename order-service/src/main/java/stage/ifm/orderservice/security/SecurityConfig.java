@@ -29,7 +29,7 @@ public class SecurityConfig {
                 .sessionManagement(sm->sm.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .csrf(csrf -> csrf.disable())
                 .headers(h->h.frameOptions(foo->foo.disable()))
-                .authorizeHttpRequests(ar->ar.requestMatchers("/h2-console/**","/api/orders/**").permitAll())
+                .authorizeHttpRequests(ar->ar.requestMatchers("/h2-console/**").permitAll())
                // .authorizeHttpRequests(ar->ar.requestMatchers("/api/products/**").hasAuthority("USER"))
                 .authorizeHttpRequests(
                         ar->ar.anyRequest().authenticated()
