@@ -55,6 +55,8 @@
 ##### Afficher les detailles d'un order 
 <img width="1895" height="668" alt="image" src="https://github.com/user-attachments/assets/e5775400-03d0-4a00-b19e-9b0ba7f8c86e" />
 <img width="913" height="664" alt="image" src="https://github.com/user-attachments/assets/93ee6cb4-f16d-459e-82f0-85a36b813dde" />
+<img width="916" height="613" alt="image" src="https://github.com/user-attachments/assets/0cda1f18-ecac-4a0f-92fc-74648f1f256b" />
+
 
 
 
