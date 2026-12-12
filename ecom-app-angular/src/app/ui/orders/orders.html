@@ -19,6 +19,7 @@
               <td>{{ o.date }}</td>
               <td>{{ o.orderState }}</td>
               <td>{{ o.productItems.length }}</td>
+              <td class="btn btn-success" (click)="getOrderDetails(o)">Order-Details</td>
             </tr>
           }
         </tbody>

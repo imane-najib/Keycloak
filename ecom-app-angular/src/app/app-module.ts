@@ -9,6 +9,7 @@ import { HttpClientModule } from '@angular/common/http';
 import { provideRouter, RouterLink, RouterOutlet } from '@angular/router';
 import { KeycloakAngularModule, KeycloakService, provideKeycloak } from 'keycloak-angular';
 import { Orders } from './ui/orders/orders';
+import { OrderDetails } from './ui/order-details/order-details';
 
 function initializeKeycloak(keycloak: KeycloakService) {
   return () =>
@@ -27,7 +28,7 @@ function initializeKeycloak(keycloak: KeycloakService) {
 }
 
 @NgModule({
-  declarations: [App, Products, Customers, Orders],
+  declarations: [App, Products, Customers, Orders, OrderDetails],
   imports: [
     BrowserModule,
     KeycloakAngularModule,
