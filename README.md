@@ -44,6 +44,23 @@
 <img width="1185" height="723" alt="image" src="https://github.com/user-attachments/assets/40ea4641-e761-468f-a5c6-b4db73c82d43" />
 <img width="1430" height="803" alt="image" src="https://github.com/user-attachments/assets/b873e69d-ccb1-4243-94b3-477895d09048" />
 <img width="893" height="897" alt="image" src="https://github.com/user-attachments/assets/51ff431c-8848-42ac-8340-f322224f1270" />
+<img width="957" height="912" alt="image" src="https://github.com/user-attachments/assets/6a4b4811-6b27-4522-8b98-36a7f25fc6fe" />
+
+#### Affichage apres authentification
+<img width="808" height="711" alt="image" src="https://github.com/user-attachments/assets/f5b36424-a8a8-4603-ac97-87755e857494" />
+
+#### Affichager les orders : frontend
+<img width="888" height="427" alt="image" src="https://github.com/user-attachments/assets/983abbf6-e2a6-4ac4-9b12-4c066425ed6e" />
+
+##### Afficher les detailles d'un order 
+<img width="1895" height="668" alt="image" src="https://github.com/user-attachments/assets/e5775400-03d0-4a00-b19e-9b0ba7f8c86e" />
+<img width="913" height="664" alt="image" src="https://github.com/user-attachments/assets/93ee6cb4-f16d-459e-82f0-85a36b813dde" />
+
+
+
+
+
+
 
 
 
